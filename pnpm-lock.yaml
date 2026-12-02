@@ -61,9 +61,18 @@ importers:
       lefthook:
         specifier: ^2.1.12
         version: 2.1.12
+      oxfmt:
+        specifier: 0.81.0
+        version: 0.81.0(vite-plus@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5(@types/node@24.13.3)(@vitest/ui@5.1.2(vitest@5.1.2))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(typescript@7.0.2)(yaml@2.9.0))
+      oxlint:
+        specifier: 1.96.0
+        version: 1.96.0(vite-plus@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5(@types/node@24.13.3)(@vitest/ui@5.1.2(vitest@5.1.2))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(typescript@7.0.2)(yaml@2.9.0))
       ts-morph:
         specifier: ^28.0.0
         version: 28.0.0
+      tsrs:
+        specifier: 7.1.0-beta.tsrs7
+        version: 7.1.0-beta.tsrs7
       tsx:
         specifier: 4.23.13
         version: 4.23.13
@@ -3317,7 +3326,7 @@ packages:
     deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   steam-resources@https://codeload.github.com/dotabod/node-steam-resources/tar.gz/c53785ab9bf73ae341c37e67ceae038c4dd25bc5:
-    resolution: {gitHosted: true, integrity: sha512-OFFTrhI32oz4zNyczou2Isk9fwshbWbk2M0YQf0g1RWDih9pn5nFRYGbrpPItBoRACVDc5LbIaHqRSt22bHFpg==, tarball: https://codeload.github.com/dotabod/node-steam-resources/tar.gz/c53785ab9bf73ae341c37e67ceae038c4dd25bc5}
+    resolution: {tarball: https://codeload.github.com/dotabod/node-steam-resources/tar.gz/c53785ab9bf73ae341c37e67ceae038c4dd25bc5}
     version: 1.2.2
 
   steam-session@1.9.4:
