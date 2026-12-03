@@ -33,6 +33,8 @@
     "eslint-plugin-sonarjs": "4.2.0",
     "knip": "^6.34.0",
     "lefthook": "^2.1.12",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "ts-morph": "^28.0.0",
     "tsrs": "7.1.0-beta.tsrs7",
     "tsx": "4.23.13",
