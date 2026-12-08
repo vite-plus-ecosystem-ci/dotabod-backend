@@ -61,9 +61,18 @@ importers:
       lefthook:
         specifier: ^2.1.12
         version: 2.1.12
+      oxfmt:
+        specifier: 0.82.0
+        version: 0.82.0(vite-plus@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7(@types/node@24.13.3)(@vitest/ui@5.1.2(vitest@5.1.2))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(typescript@7.0.2)(yaml@2.9.0))
+      oxlint:
+        specifier: 1.97.0
+        version: 1.97.0(vite-plus@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7(@types/node@24.13.3)(@vitest/ui@5.1.2(vitest@5.1.2))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(typescript@7.0.2)(yaml@2.9.0))
       ts-morph:
         specifier: ^28.0.0
         version: 28.0.0
+      tsrs:
+        specifier: 7.1.0-rc.1
+        version: 7.1.0-rc.1
       tsx:
         specifier: 4.23.13
         version: 4.23.13
