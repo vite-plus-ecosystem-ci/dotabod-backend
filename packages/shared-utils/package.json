@@ -22,9 +22,9 @@
   },
   "scripts": {
     "prebuild": "rm -rf dist",
-    "build": "tsdown --config ../../tsdown.config.ts src/index.ts src/heartbeat.ts src/logger.ts -f esm -d dist --sourcemap",
+    "build": "vp pack --config ../../tsdown.config.ts src/index.ts src/heartbeat.ts src/logger.ts -f esm -d dist --sourcemap",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vp test run"
   },
   "dependencies": {
     "@sentry/core": "^11.29.0",
