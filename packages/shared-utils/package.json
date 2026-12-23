@@ -22,7 +22,7 @@
   },
   "scripts": {
     "prebuild": "rm -rf dist",
-    "build": "vp pack --config ../../tsdown.config.ts src/index.ts src/heartbeat.ts src/logger.ts -f esm -d dist --sourcemap",
+    "build": "vp pack src/index.ts src/heartbeat.ts src/logger.ts -f esm -d dist --sourcemap",
     "typecheck": "tsc --noEmit",
     "test": "vp test run"
   },
